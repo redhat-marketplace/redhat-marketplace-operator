@@ -150,7 +150,7 @@ spec:
               memory: 12Mi
             limits:
               cpu: 15m
-              memory: 30Mi
+              memory: 100Mi
           env:
           - name: GOMEMLIMIT
             valueFrom:
