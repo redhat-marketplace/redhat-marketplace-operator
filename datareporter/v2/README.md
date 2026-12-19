@@ -119,13 +119,14 @@ spec:
         secretKeyRef:
           name: tls-ca-certificates
           key: tls.key
-    cipherSuites: 
-    - TLS_AES_128_GCM_SHA256
+    cipherSuites:
     - TLS_AES_256_GCM_SHA384
-    - TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+    - TLS_AES_128_GCM_SHA256
+    - TLS_CHACHA20_POLY1305_SHA256
+    - TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
     - TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
     - TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
-    - TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
+    - TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
     insecureSkipVerify: false
     minVersion: VersionTLS12
   userConfig:   # Optional metadata to apply to report sent to data-service for a specific user
